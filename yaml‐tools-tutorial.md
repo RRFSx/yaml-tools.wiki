@@ -59,13 +59,13 @@ demo:
 yquery mini01.yaml "demo/configuration/detail/0/meaning/4/L" edit=letters |\
   yquery pipe "demo/configuration/suite" edit=yaml
 ```
-The above example shows how we can use piping to modify multiple elements.
+The above example shows how we can use piping to modify multiple elements in one command line.
 #### (4). Append an element
 ```
 yquery mini02.yaml "demo/configuration/detail/0/meaning" dump |\
   yquery mini01.yaml "demo/configuration/detail/0/meaning/0" append=pipe
 ```
-The first `yquery` command outputs a list of 4 items. The second `yquery` command append these 4 items to the corresponding list in `mini01.yaml`
+The first `yquery` command outputs a list of 4 items. The second `yquery` command append these 4 items to the corresponding list in `mini01.yaml`. We have to add `/0` at the end of the second query string to let `yquery` know that we want to make edits at that nesting level (here `0` is a place holder and any digits will work)
 ```
 yquery mini02.yaml "demo/configuration/detail" dump |\
   yquery mini01.yaml "demo/configuration/detail/0" append=pipe
