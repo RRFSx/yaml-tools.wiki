@@ -21,7 +21,7 @@ cd samples
 ```
 
 ### 3. play with JEDI YAML files
-#### 3.1 split JEDI observers into individual YAML files
+### 3.1 split JEDI observers into individual YAML files
 ```
 mkdir tmp
 cd tmp
@@ -38,7 +38,7 @@ jediYSplitObsr.sh ../rrfs_mpasjedi_2024052700_getkf_observer.yaml enkf
 ```
 If you compare two sets of 16 observer yaml files from Var and Enkf respectively, you will find that they are the same.
 
-#### 3.2 empty the observer section so as to check other JEDI YAML parts easily
+### 3.2 empty the observer section so as to check other JEDI YAML parts easily
 ```
 jediYEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 vi emptyobs.yaml
