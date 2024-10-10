@@ -1,5 +1,3 @@
-# yaml-tools
-
 YAML files are a key component of the JEDI system. Efficient handling of these files is crucial for both research and operational development within JEDI. To support this, we need simple, intuitive, and user-friendly command-line tools that allow scientists to easily examine, compare, manipulate, and break down or assemble YAML files.
 
 Python's [PyYAML module](https://pypi.org/project/PyYAML/) offers powerful functionality for developers, enabling detailed control over YAML file handling. However, it comes with a learning curve and requires coding and debugging.
