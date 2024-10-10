@@ -40,7 +40,7 @@ Additionally, you can use the optional `dump` command-line option to output the 
 
 ### 2. `yquery`
 ```
-yquery <pipe|file> [querystr] [traverse|dump|edit=<pipe|file|string>|append=<pipe|file>|delete]
+yquery <pipe|file> [querystr] [traverse|dump|edit=|append=|delete]
 ```
 This script queries a specific element in a YAML file using a query string.   
 - `pipe`: Reads YAML data from the system's standard input, allowing this command to be used in command-line piping.
