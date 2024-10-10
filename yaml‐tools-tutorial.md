@@ -1,5 +1,5 @@
 ### 1. Load Python Environment
-Any python environment which has `PyYAML` module installed.    
+Any python environment which has `PyYAML` module installed works for `yaml-tools`.    
 For NOAA RDHPCS (Hera/Jet/Orion/Hercules), RDASApp's EVA Python environment meets this requirement.
 ```
 git clone https://github.com/NOAA-EMC/RDASApp
