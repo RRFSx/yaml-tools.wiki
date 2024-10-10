@@ -25,31 +25,40 @@ cd samples
 ```
 mkdir tmp
 cd tmp
-jediSplitObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
+jediYSplitObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 ```
 This command splits 16 observers into individual yaml files:
 ```
 yamlobs.0.yaml   yamlobs.11.yaml  yamlobs.13.yaml  yamlobs.15.yaml  yamlobs.1.yaml  yamlobs.3.yaml  yamlobs.5.yaml  yamlobs.7.yaml  yamlobs.9.yaml
 yamlobs.10.yaml  yamlobs.12.yaml  yamlobs.14.yaml  yamlobs.16.yaml  yamlobs.2.yaml  yamlobs.4.yaml  yamlobs.6.yaml  yamlobs.8.yaml
 ```
+For EnKF YAML files, we need to add 'enkf' at the end of the command line, otherwise we will get an error message `KeyError: 'cost function'`
+```
+jediYSplitObsr.sh ../rrfs_mpasjedi_2024052700_getkf_observer.yaml enkf
+```
+If you compare two sets of 16 observer yaml files from Var and Enkf respectively, you will find that they are the same.
+
 #### 3.2 empty the observer section so as to check other JEDI YAML parts easily
 ```
-jediEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
+jediYEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 vi emptyobs.yaml
 ```
+For EnKF YAML files, we need to add 'enkf' at the end of the command line, otherwise we will get an error message `KeyError: 'cost function'`
 
 ### 3.3 Assemble any observer from step 3.1 into a DA-ready YAML file
 ```
-jediOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.0.yaml  > ens3dvar.0.yaml
-jediOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.5.yaml  > ens3dvar.5.yaml
-jediOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.8.yaml  > ens3dvar.8.yaml
-jediOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml  > ens3dvar.16.yaml
+jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.0.yaml  > ens3dvar.0.yaml
+jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.5.yaml  > ens3dvar.5.yaml
+jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.8.yaml  > ens3dvar.8.yaml
+jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml  > ens3dvar.16.yaml
 ```
+For EnKF YAML files, we need to add 'enkf' at the end of the command line, otherwise we will get an error message `KeyError: 'cost function'`
 
 ### 3.4 Combine different observations into one merged YAML file for variational or hybrid-variational DA tests
 ```
-jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.8.yaml > ens3dvar.0+8.yaml
-jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml > ens3dvar.0+5+8.yaml
-jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml ens3dvar.16.yaml > ens3dvar.0+5+8+16.yaml
+jediYMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.8.yaml > ens3dvar.0+8.yaml
+jediYMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml > ens3dvar.0+5+8.yaml
+jediYMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml ens3dvar.16.yaml > ens3dvar.0+5+8+16.yaml
 vi ens3dvar.0+8.yaml
 ```
+For EnKF YAML files, we use the command `jediYMergeEnkfObsr.sh`
