@@ -70,6 +70,7 @@ The first `yquery` command outputs a list of 4 items. The second `yquery` comman
 yquery mini02.yaml "demo/configuration/detail" dump |\
   yquery mini01.yaml "demo/configuration/detail/0" append=pipe
 ```
+Compare the outputs from the above two "append" examples and you can see they append lists at different nesting levels.
 
 #### (5). Delete an element
 ```
@@ -88,6 +89,7 @@ A directory `bd_mini01.yaml/` is created and the directory structure mimics the 
 ```
 ymergeList mini01.yaml "demo/configuration/detail" mini02.yaml mini03.yaml mini04.yaml
 ```
+This merges four yaml files into one and hence expands the list paired with the key specified by the query string.
 ```
 ymergeList 131var.yaml "cost function/observations/observers" 233var.yaml 188var.yaml > combine.yaml
 ```
