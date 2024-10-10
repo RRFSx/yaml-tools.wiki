@@ -33,7 +33,7 @@ yquery mini01.yaml dump
 yquery mini01.yaml "demo/configuration/detail/0/meaning" dump
 ```
 
-### (3) edit an element
+#### (3) edit an element
 ```
 yquery mini01.yaml "demo/configuration/detail/0/meaning/4/L" dump
 yquery mini01.yaml "demo/configuration/detail/0/meaning/4/L" edit=Letters
@@ -60,7 +60,7 @@ yquery mini01.yaml "demo/configuration/detail/0/meaning/4/L" edit=letters |\
   yquery pipe "demo/configuration/suite" edit=yaml
 ```
 The above example shows how we can use piping to modify multiple elements.
-### 4. Append an element
+#### (4). Append an element
 ```
 yquery mini02.yaml "demo/configuration/detail/0/meaning" dump |\
   yquery mini01.yaml "demo/configuration/detail/0/meaning/0" append=pipe
@@ -71,20 +71,20 @@ yquery mini02.yaml "demo/configuration/detail" dump |\
   yquery mini01.yaml "demo/configuration/detail/0" append=pipe
 ```
 
-### 5. Delete an element
+#### (5). Delete an element
 ```
 yquery 131var.yaml dump
 yquery 131var.yaml "test" delete
 ```
 The above example shows how to remove the "test" section in a YAML file
 
-### 6. ybreakdown
+#### (6). ybreakdown
 ```
 ybreakdown mini01.yaml
 ```
 A directory `bd_mini01.yaml/` is created and the directory structure mimics the nesting structure in `mini01.yaml`
 
-### 7. ymergeList
+#### (7). ymergeList
 ```
 ymergeList mini01.yaml "demo/configuration/detail" mini02.yaml mini03.yaml mini04.yaml
 ```
@@ -93,7 +93,7 @@ ymergeList 131var.yaml "cost function/observations/observers" 233var.yaml 188var
 ```
 This merges three different types of observations (131, 233, 188) into one 3DEnVAR yaml file.
 
-### 8. Play with other JEDI yaml files
+#### (8). Play with other JEDI yaml files
 ```
 yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function"
