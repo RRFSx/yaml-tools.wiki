@@ -2,7 +2,7 @@ YAML files are a key component of the JEDI system. Efficient handling of these f
 
 Python's [PyYAML module](https://pypi.org/project/PyYAML/) offers powerful functionality for developers, enabling detailed control over YAML file handling. However, it comes with a learning curve and requires coding and debugging.
 
-Alternatively, [`yq`](https://github.com/mikefarah/yq) a lightweight and portable command-line YAML, JSON and XML processor. While useful, it lacks a few key features that are essential for working with JEDI YAML files:   
+Alternatively, [`yq`](https://github.com/mikefarah/yq) is a lightweight and portable command-line YAML, JSON and XML processor. While useful, it lacks a few key features that are essential for working with JEDI YAML files:   
 * JEDI YAML files often include spaces in key names, such as `cost function`, but currently, as far as I know, yq does not support handling spaces in key names.
 * yq does not provide a easy way to view top-level keys at the given nesting level.
 * yq does not support traversing a YAML file to output a tree structure of its keys.
@@ -51,7 +51,7 @@ This script queries a specific element in a YAML file using a query string.
 If no action is specified, `yquery` will print the keys or list size at the level specified by the query string.
 - `traverse`: Navigates through the nested structure of the YAML data, starting at the level defined by the query string and descending into sub-elements until reaching the leaf elements.
 - `dump`: Outputs the YAML content specified by the query string in standard YAML format.
-- `edit=<pipe|file|string>`: Modifies the value of the YAML element at the location defined by the query string. If the value is a dictionary or list, the new value is read from standard input (e.g., via piping) or another YAML file. For literals, the new value is specified directly after the = sign.
+- `edit=<pipe|file|string>`: Modifies the value of the YAML element at the location defined by the query string. If the value is a dictionary or list, the new value is read from standard input (e.g., via piping) or another YAML file. For literals, the new value is specified directly after the `=` sign.
 - `append=<pipe|file>`: Adds a new key to a dictionary or an item to a list at the level specified by the query string. The value to append is read from standard input or another YAML file. No changes are made if the query string refers to a literal.
 - `delete`: Removes a key from a dictionary or an item from a list at the level defined by the query string.
 
