@@ -9,7 +9,7 @@ Alternatively, [`yq`](https://github.com/mikefarah/yq) a lightweight and portabl
 
 A PyYaml-based `yaml-tools` repository is developed to address the above limitations. This repo includes the following utilities:
 
-### 0. NOTE:
+### NOTE:
 * `< >` means `required`
 * `[ ]` means `optional`
 * `|` means `or`
