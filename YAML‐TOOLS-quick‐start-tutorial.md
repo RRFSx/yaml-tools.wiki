@@ -40,7 +40,8 @@ yquery mini01.yaml "demo/configuration/detail/0/meaning/4/L" edit=Letters
 ```
 The above yquery/edit command changed the value of `Laptop` to `Letters`
 ```
-yquery mini02.yaml "demo/configuration/detail/0/meaning" dump | yquery mini01.yaml "demo/configuration/detail/0/meaning" edit=pipe
+yquery mini02.yaml "demo/configuration/detail/0/meaning" dump | \
+   yquery mini01.yaml "demo/configuration/detail/0/meaning" edit=pipe
 ```
 In the above, the first `yquery` command dumps the list paired with the `.../meaning` key from `mini02.yaml` and pipe it to another `yquery` command where the corresponding element from `mini01.yaml` is replaced and the output is as follows:
 ```
