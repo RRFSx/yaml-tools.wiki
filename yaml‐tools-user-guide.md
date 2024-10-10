@@ -3,9 +3,9 @@ YAML files are a key component of the JEDI system. Efficient handling of these f
 Python's [PyYAML module](https://pypi.org/project/PyYAML/) offers powerful functionality for developers, enabling detailed control over YAML file handling. However, it comes with a learning curve and requires coding and debugging.
 
 Alternatively, [`yq`](https://github.com/mikefarah/yq) a lightweight and portable command-line YAML, JSON and XML processor. While useful, it lacks a few key features that are essential for working with JEDI YAML files:   
-* JEDI YAML files often include spaces in key names, such as `cost function`, but currently, as far as I know, `yq` does not support handling spaces in key names.
-* `yq` does not provide a easy way to view top-level keys at the given nesting level.
-* `yq` does not support traversing a YAML file to output a tree structure of its keys.
+* JEDI YAML files often include spaces in key names, such as `cost function`, but currently, as far as I know, yq does not support handling spaces in key names.
+* yq does not provide a easy way to view top-level keys at the given nesting level.
+* yq does not support traversing a YAML file to output a tree structure of its keys.
 
 A PyYaml-based `yaml-tools` repository is developed to address the above limitations. This repo includes the following utilities:
 
