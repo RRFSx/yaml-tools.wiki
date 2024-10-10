@@ -93,19 +93,19 @@ ymergeList 131var.yaml "cost function/observations/observers" 233var.yaml 188var
 ```
 This merges three different types of observations (131, 233, 188) into one 3DEnVAR yaml file.
 
-### 8. Play with other sample JEDI yaml files
+### 8. Play with other JEDI yaml files
 ```
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function"
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background"
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background" traverse
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background" dump > background.yaml
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function"
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background"
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background" traverse
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/background" dump > background.yaml
 vi background.yaml
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/observations/observers/0/obs filters/0/action" traverse
-./yquery samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/observations/observers/0/obs filters/0/action" dump
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/observations/observers/0/obs filters/0/action" traverse
+yquery rrfs_mpasjedi_2024052700_Ens3Dvar.yaml "cost function/observations/observers/0/obs filters/0/action" dump
 ```
 ```
-./ybreakdown samples/rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
-cd rrfs_mpasjedi_2024052700_Ens3Dvar.yaml/cost function/observations/observers
+ybreakdown rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
+cd "bd_rrfs_mpasjedi_2024052700_Ens3Dvar.yaml/cost function/observations/observers"
 ```
 Under the `observers` subdirectory, you can see 16 observers and you can compare configurations from different observers.
