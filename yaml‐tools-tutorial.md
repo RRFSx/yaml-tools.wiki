@@ -11,7 +11,7 @@ source ush/load_eva.sh
 ```
 mkdir -p /tmp/$USER
 cd /tmp/$USER
-git clone https://github.com/rrfsx/yaml-tools.git
+git clone https://github.com/RRFSx/yaml-tools.git
 cd yaml-tools
 module use modulefiles
 module load yaml-tools
