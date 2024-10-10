@@ -43,7 +43,7 @@ If you compare two sets of 16 observer yaml files from Var and Enkf respectively
 jediYEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 vi emptyobs.yaml
 ```
-For EnKF YAML files, we need to add 'enkf' at the end of the command line, otherwise we will get an error message `KeyError: 'cost function'`
+For EnKF YAML files, we need to add 'enkf' at the end of the command line.
 
 ### 3.3 Assemble any observer from step 3.1 into a DA-ready YAML file
 ```
@@ -52,7 +52,7 @@ jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.5.yaml  > ens3
 jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.8.yaml  > ens3dvar.8.yaml
 jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml  > ens3dvar.16.yaml
 ```
-For EnKF YAML files, we need to add 'enkf' at the end of the command line, otherwise we will get an error message `KeyError: 'cost function'`
+For EnKF YAML files, we need to add 'enkf' at the end of the command line.
 
 ### 3.4 Combine different observations into one merged YAML file for variational or hybrid-variational DA tests
 ```
