@@ -49,7 +49,7 @@ jediOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml  > ens3
 ### 3.4 Combine different observations into one merged YAML file for variational or hybrid-variational DA tests
 ```
 jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.8.yaml > ens3dvar.0+8.yaml
-vi ens3dvar.0+8.yaml
 jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml > ens3dvar.0+5+8.yaml
 jediMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml ens3dvar.16.yaml > ens3dvar.0+5+8+16.yaml
+vi ens3dvar.0+8.yaml
 ```
