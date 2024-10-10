@@ -63,6 +63,6 @@ This script breaks down a YAML file into individual elements, top to bottom, and
 ### 4. `ymergeList <file1> <querystr> <file2> [file3]...[fileN]`
 This script allows you to merge multiple YAML files into one by combining the lists specified by the query string. It assumes that all files share the same structure up to the destination level. The lists from the other files are merged into the `file1` YAML data and the result is output to stdout. This functionality is particularly useful for combining different `observations/observers` from various types of observations.
 
-Feel free to contact Guoqing.Ge@noaa.gov for any questions/comments.
+Feel free to contact Guoqing.Ge at noaa.gov for any questions/comments.
 
 
