@@ -38,23 +38,24 @@ jediYSplitObsr.sh ../rrfs_mpasjedi_2024052700_getkf_observer.yaml enkf
 ```
 If you compare two sets of 16 observer yaml files from Var and Enkf respectively, you will find that they are the same.
 
-### 3.2 empty the observer section so as to check other JEDI YAML parts easily
+### 3.2 empty the observer section so as to check core JEDI YAML data structure
 ```
 jediYEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 vi emptyobs.yaml
 ```
 For EnKF YAML files, we need to add 'enkf' at the end of the command line.
 
-### 3.3 Assemble any observer from step 3.1 into a DA-ready YAML file
+### 3.3 Assemble any observer from step 3.1 to produce a one-observer DA-ready YAML file
 ```
 jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.0.yaml  > ens3dvar.0.yaml
 jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.5.yaml  > ens3dvar.5.yaml
 jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.8.yaml  > ens3dvar.8.yaml
-jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml  > ens3dvar.16.yaml
+jediYOneObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml yamlobs.16.yaml > ens3dvar.16.yaml
 ```
-For EnKF YAML files, we need to add 'enkf' at the end of the command line.
+The first command line parameter is any DA-ready YAML file and the the second one is an observer file generated at step 3.1.  
+For EnKF YAML files, we need to add 'enkf' at the end of the command line and before the redirection sign `>`.
 
-### 3.4 Combine different observations into one merged YAML file for variational or hybrid-variational DA tests
+### 3.4 Combine different observers into one merged YAML file for DA tests
 ```
 jediYMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.8.yaml > ens3dvar.0+8.yaml
 jediYMergeVarObsr.sh ens3dvar.0.yaml ens3dvar.5.yaml ens3dvar.8.yaml > ens3dvar.0+5+8.yaml
