@@ -38,7 +38,7 @@ jediYSplitObsr.sh ../rrfs_mpasjedi_2024052700_getkf_observer.yaml enkf
 ```
 If you compare two sets of 16 observer yaml files from Var and Enkf respectively, you will find that they are the same.
 
-### 3.2 empty the observer section so as to check core JEDI YAML data structure
+### 3.2 empty the observer section so as to check the core JEDI YAML data structure
 ```
 jediYEmptyObsr.sh ../rrfs_mpasjedi_2024052700_Ens3Dvar.yaml
 vi emptyobs.yaml
